@@ -1,0 +1,51 @@
+SAVA — di Francesco Mario Ditaranto, con Claude AI
+
+(c) 2026 Francesco Mario Ditaranto. Tutti i diritti riservati sul gioco: codice,
+ricostruzione della citta' di Sava e contenuti originali. Vietato modificarlo,
+decompilarlo o ridistribuirlo senza il consenso scritto dell'autore.
+
+I materiali di terzi usati nel gioco restano dei rispettivi autori e sono usati su
+licenza. Qui sotto sono elencati soltanto i nomi degli autori, come richiesto dalle
+licenze. Licenze in prevalenza CC-BY 4.0 e CC0; alcune MIT (Microsoft Rocketbox,
+godot-active-ragdoll, Godot Engine); carattere SIL OFL 1.1; dati cartografici ODbL
+e CC-BY 4.0.
+
+=====================================================================
+
+MODELLI 3D
+lionsharp, Bratva02, Atlasmodels, NETRUNNER_pl, Invictus.Art.00, B.M.A, razor24,
+begemot.988888, solid3ddd, ALIEEEN, kirikom9000, Planetrix23, dk_artist, Raffey,
+bez_glaza, Blulike1969, francoisespagnet, BazukaliKartal (oggi BBARTS), adriansheremet,
+emarshall, rodrigogelmi, k.che4in (scansione di Nikitos e 3130), matousekfoto,
+a0930582398, itsvipergfx, pewcus-tunbek, giuffridamassimino, attix84work, ziedjemai83,
+Sxi.Sai, ArnaudGaidon, AbgAsyraaf, Max-5532, stefrolland, Lexyc16, better_peter,
+farhad.Guli, CasacadeOperations, minghau, wintrez, tnnv, NissanFR, aimix, luizantonix,
+comrade1280, temp0.crazy, bluoppVR, MarcosGigena, lazercar, ndnosleep, danilo2222255,
+empty_mirror, AlexanderChen394, budistudios, drydoctoregg, jamie3d, EmanuelRestrepoVelez,
+roy.3dartist, lokeig, wisdom3D, frankestudios71, kutejnikov, berkgedik. Modelli CC0: Poly Haven.
+
+PERSONAGGI
+Microsoft Rocketbox Avatar Library (c) Microsoft.
+
+SUONI
+GGBotNet, qubodup, rubberduck, Tabasco, SpringySpringo, artisticdude, isaiah658,
+Thimras, Fantozzi, e la "Free Firearm Sound Library" (OpenGameArt).
+
+ANIMAZIONI
+Quaternius.
+
+CODICE DI TERZI
+Danil Khmyrov (godot-active-ragdoll).
+
+CARATTERE
+Jeremy Tribby (Barlow).
+
+FOTO D'AMBIENTE (interni)
+Greg Zaal, Jarod Guest, Sergej Majboroda, Philip Modin, Jenelle van Heerden (Poly Haven).
+
+DATI DELLA MAPPA
+(c) OpenStreetMap contributors; Agenzia delle Entrate - Catasto e Regione Puglia (SIT Puglia);
+AGEA; Overture Maps Foundation; OpenAddresses; Meta e World Resources Institute.
+
+MOTORE
+Godot Engine.
