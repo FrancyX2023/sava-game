@@ -1,7 +1,7 @@
 # Installa o aggiorna Sava su Windows. Non servono account ne' permessi di amministratore.
 # irm https://raw.githubusercontent.com/FrancyX2023/sava-game/main/installa.ps1 | iex
 & {
-  param([string]$Dove, [string]$Fonte = 'https://raw.githubusercontent.com/FrancyX2023/sava-game/5b79f922a55d59c77f4c7bcceb5ff0e168c62f3c', [switch]$SenzaIcona)
+  param([string]$Dove, [string]$Fonte = 'https://raw.githubusercontent.com/FrancyX2023/sava-game/719b056a91d04f9a573cc4f3334503c27f8a88ed', [switch]$SenzaIcona)
   $ErrorActionPreference = 'Stop'
   $ProgressPreference = 'SilentlyContinue'
   # INIZIO ELENCO
